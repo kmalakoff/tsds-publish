@@ -6,8 +6,8 @@ import path from 'path';
 import Queue from 'queue-cb';
 import type { CommandCallback, CommandOptions } from 'tsds-lib';
 import url from 'url';
-import hasChanged from './lib/hasChanged.ts';
-import parseArgs from './lib/parseArgs.ts';
+import hasChanged from './lib/has-changed.ts';
+import parseArgs from './lib/parse-args.ts';
 
 const major = +process.versions.node.split('.')[0];
 // `node -e`, `node -p` and stdin scripts define require and __filename as globals, so a typeof check alone
